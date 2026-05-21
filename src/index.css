@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", "Cairo", system-ui, sans-serif;
+  --font-display: "Cairo", "Tajawal", system-ui, sans-serif;
+  --color-brand-blue: #050b14;
+  --color-brand-blue-light: #0d1726;
+  --color-brand-gold: #c5a880;
+  --color-brand-gold-hover: #b09168;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-blue);
+  color: #f3f4f6;
+  direction: rtl;
+  text-align: right;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom gold ambient glow styling */
+.ambient-glow {
+  background: radial-gradient(circle at 50% -20%, rgba(197, 168, 128, 0.15) 0%, transparent 70%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3e7d3 0%, #c5a880 50%, #a3845b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050b14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c2a3e;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a880;
+}
